@@ -2,67 +2,35 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Lecture no.2 </title>
+    <title>Multi-level list Nested List</title>
+    
 </head>
 <body>
 
-    <h1> Order List </h1>
+    <h2>Multi-level list Nested List</h2>
 
-    <!-- Main Ordered List with Roman Numerals -->
-    <ol type="I">
-        <li>List Item 1 
-            <!-- Sub-list with Lowercase Alphabets -->
-            <ol type="a">
-                <li>Nested item 1.1</li>
-                <li>Nested item 1.2</li>
+    <ul style="list-style-type: disc;">
+        <li>Daily computing</li>
+        <li>Web design
+            <ol type="1">
+                <li>html 5</li>
+                <li>hyperlink</li>
+                <li>Inserting Images</li>
             </ol>
         </li>
-        
-        <li>List Item 2
-            <!-- Sub-list with Numbers -->
-            <ol type="1">
-                <li>Nested item 2.1</li>
-                <li>Nested item 2.2
-                    <!-- Unordered Sub-list with Circles -->
-                    <ul style="list-style-type: circle;">
-                        <li>Nested item 2.2.1</li>
-                        <li>Nested item 2.2.2
-                            <!-- Unordered Sub-list with Squares -->
-                            <ul style="list-style-type: square;">
-                                <li>Nested item 2.2.2.1</li>
-                                <li>Nested item 2.2.2.2</li>
-                            </ul>
-                        </li>
-                        <li>Nested item 2.2.3</li>
+        <li>Javascript
+            <ul style="list-style-type: circle;">
+                <li>conditional structure
+                    <ul style="list-style-type: square;">
+                        <li>If statment</li>
+                        <li>If else statement</li>
+                        <li>case statement</li>
                     </ul>
                 </li>
-                <li>Nested item 2.3</li>
-            </ol>
-        </li>
-
-        <li>List Item 3
-            <!-- Unordered Sub-list with Bullets -->
-            <ul style="list-style-type: disc;">
-                <li>Nested item 3.1</li>
-                <li>Nested item 3.1</li>
-                <li>Nested item 3.1</li>
+                <li>loop statement</li>
             </ul>
         </li>
-    </ol>
-
-    <!-- Definition List -->
-    <dl>
-        <dt>COMP 249</dt>
-        <dd>Object-Oriented Programming II.</dd>
-        <dt>Soen287</dt>
-        <dd>Web Programming.</dd>
-    </dl>
-
-    <!-- Paragraph with Superscript and Subscript -->
-    <p>This is a <sup>5</sup>test<sub>9</sub> for Assignment 1.</p>
-
-    <!-- Figure Caption / Label -->
-    <p><strong>Figure 1. List illustartion in HTML</strong></p>
-
-</body>
+    </ul>
+<a href="index2.html">Go to Page 2</a> | 
+<a href="index3.html">Go to Page 3</a>
 </html>
